@@ -1,44 +1,12 @@
 Welcome to the MiBeesFly wiki!
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>MiBeesFly 🐝 — Project Wiki</h1>
-<p><a href="https://img.shields.io/badge/STATUS-WORK%20IN%20PROGRESS-E60026?style=plastic&amp;labelColor=0D0D0D&amp;logo=github&amp;logoColor=white">Status</a>
-<a href="https://img.shields.io/badge/PHASE-HARDWARE%20DESIGN-1E90FF?style=plastic&amp;labelColor=0D0D0D">Phase</a>
-<a href="https://img.shields.io/badge/MCU-STM32F767ZI-03234B?style=plastic&amp;labelColor=0D0D0D&amp;logo=stmicroelectronics&amp;logoColor=white">MCU</a>
-<a href="https://img.shields.io/badge/EDA-KiCad-314CB0?style=plastic&amp;labelColor=0D0D0D&amp;logo=kicad&amp;logoColor=white">EDA</a>
-<a href="https://img.shields.io/badge/Firmware-C%20%7C%20STM32CubeIDE-00599C?style=plastic&amp;labelColor=0D0D0D&amp;logo=c&amp;logoColor=white">Firmware</a></p>
-<p><strong>I'm building a flight controller from scratch.</strong> A carrier module I'm designing in KiCad, built around an STM32 Nucleo-F767ZI, running C firmware I'm writing in STM32CubeIDE, flying a 450-class quadcopter. The plan is to fuse GPS, compass, optical flow, lidar and barometer so it holds position without drifting — indoors and out.</p>
-<p><em>Last updated: 14 November 2026</em></p>
-<hr>
-<h2>📊 Where I'm at right now</h2>
-<p><strong>Short version: I've bought the parts, I've picked my compute platform, and I'm about to start the custom hardware design.</strong> I haven't drawn a schematic yet and I haven't written any firmware. The project is about two weeks old.</p>
-<pre><code>Overall progress   ███░░░░░░░░░░░░░░░░░   ~15%
-</code></pre>
+# MiBeesFly 🐝 — Project Wiki
 
-# | Phase | Progress | Where I'm at
--- | -- | -- | --
-0 | Research & parts procurement | █████████░ 90% | 10 orders placed, NZ$838 spent
-1 | Platform & architecture definition | ████░░░░░░ 40% | Nucleo picked; IMU still open
-2 | Carrier schematic (KiCad) | ░░░░░░░░░░ 0% | What I'm starting next
-3 | PCB layout & fabrication | ░░░░░░░░░░ 0% | Not started
-4 | Board bring-up | ░░░░░░░░░░ 0% | Not started
-5 | Sensor drivers (C / CubeIDE) | ░░░░░░░░░░ 0% | Not started
-6 | Attitude estimation & stabilised flight | ░░░░░░░░░░ 0% | Not started
-7 | Sensor fusion & position hold | ░░░░░░░░░░ 0% | Not started
-8 | Failsafe, assembly & first flight | ░░░░░░░░░░ 0% | Not started
-
-
-<hr>
-<p><em>Apache 2.0. This is an active personal project — nothing here has flown yet.</em></p></body></html><!--EndFragment-->
-</body>
-</html># MiBeesFly 🐝 — Project Wiki
-
-![[Status](https://img.shields.io/badge/STATUS-WORK%20IN%20PROGRESS-E60026?style=plastic&labelColor=0D0D0D&logo=github&logoColor=white)](https://img.shields.io/badge/STATUS-WORK%20IN%20PROGRESS-E60026?style=plastic&labelColor=0D0D0D&logo=github&logoColor=white)
-![[Phase](https://img.shields.io/badge/PHASE-HARDWARE%20DESIGN-1E90FF?style=plastic&labelColor=0D0D0D)](https://img.shields.io/badge/PHASE-HARDWARE%20DESIGN-1E90FF?style=plastic&labelColor=0D0D0D)
-![[MCU](https://img.shields.io/badge/MCU-STM32F767ZI-03234B?style=plastic&labelColor=0D0D0D&logo=stmicroelectronics&logoColor=white)](https://img.shields.io/badge/MCU-STM32F767ZI-03234B?style=plastic&labelColor=0D0D0D&logo=stmicroelectronics&logoColor=white)
-![[EDA](https://img.shields.io/badge/EDA-KiCad-314CB0?style=plastic&labelColor=0D0D0D&logo=kicad&logoColor=white)](https://img.shields.io/badge/EDA-KiCad-314CB0?style=plastic&labelColor=0D0D0D&logo=kicad&logoColor=white)
-![[Firmware](https://img.shields.io/badge/Firmware-C%20%7C%20STM32CubeIDE-00599C?style=plastic&labelColor=0D0D0D&logo=c&logoColor=white)](https://img.shields.io/badge/Firmware-C%20%7C%20STM32CubeIDE-00599C?style=plastic&labelColor=0D0D0D&logo=c&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-WORK%20IN%20PROGRESS-E60026?style=plastic&labelColor=0D0D0D&logo=github&logoColor=white)
+![Phase](https://img.shields.io/badge/PHASE-HARDWARE%20DESIGN-1E90FF?style=plastic&labelColor=0D0D0D)
+![MCU](https://img.shields.io/badge/MCU-STM32F767ZI-03234B?style=plastic&labelColor=0D0D0D&logo=stmicroelectronics&logoColor=white)
+![EDA](https://img.shields.io/badge/EDA-KiCad-314CB0?style=plastic&labelColor=0D0D0D&logo=kicad&logoColor=white)
+![Firmware](https://img.shields.io/badge/Firmware-C%20%7C%20STM32CubeIDE-00599C?style=plastic&labelColor=0D0D0D&logo=c&logoColor=white)
 
 **I'm building a flight controller from scratch.** A carrier module I'm designing in KiCad, built around an STM32 Nucleo-F767ZI, running C firmware I'm writing in STM32CubeIDE, flying a 450-class quadcopter. The plan is to fuse GPS, compass, optical flow, lidar and barometer so it holds position without drifting — indoors and out.
 
@@ -272,3 +240,4 @@ A 450 quad with 10-inch props on 4S isn't a toy, and I'm treating it that way.
 ---
 
 *Apache 2.0. This is an active personal project — nothing here has flown yet.*
+
