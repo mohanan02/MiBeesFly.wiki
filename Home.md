@@ -1,4 +1,4 @@
-# MiBeesFly 🐝 — Project Wiki(TEST)
+# MiBeesFly 🐝 — Project Wiki
 
 ![Status](https://img.shields.io/badge/STATUS-WORK%20IN%20PROGRESS-E60026?style=plastic&labelColor=0D0D0D&logo=github&logoColor=white)
 ![Phase](https://img.shields.io/badge/PHASE-SCHEMATIC%20DESIGN-1E90FF?style=plastic&labelColor=0D0D0D)
